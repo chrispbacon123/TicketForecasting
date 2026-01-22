@@ -2,12 +2,12 @@
 
 A machine learning system for forecasting ticket prices across different event types (concerts, sports, theater, etc.).
 
-## Features
+## params
 
-- **Quantitative Features**: Historical prices, venue capacity, days until event, demand indicators
-- **Qualitative Features**: Event type, artist/team popularity tier, venue prestige, day of week, seasonality
+- **Quantitative**: Historical prices, venue capacity, days until event, demand indicators
+- **Qualitative**: Event type, artist/team popularity tier, venue prestige, day of week, seasonality
 
-## Models
+## Models/tech
 
 - **Random Forest Regressor**: Handles mixed feature types well, robust to outliers
 - **XGBoost Regressor**: Gradient boosting for improved accuracy
@@ -47,6 +47,5 @@ ticket-price-forecaster/
 └── README.md
 ```
 
-## License
 
-MIT
+
