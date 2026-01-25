@@ -85,12 +85,12 @@ def main():
         print(f"    {name:<25}: {imp:.4f}")
     
     # Save model
-    print("\n[7] Saving model...")
+    print("\n[7] Saving...")
     model_path = "ticket_forecaster_model.joblib"
     forecaster.save(model_path)
     
     # Load and verify
-    print("\n[8] Loading saved model and verifying...")
+    print("\n[8] Loading model and verifying...")
     loaded_forecaster = TicketPriceForecaster.load(model_path)
     loaded_preds = loaded_forecaster.predict(X_test)
     assert np.allclose(y_pred, loaded_preds), "Loaded model predictions don't match!"
@@ -106,3 +106,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
